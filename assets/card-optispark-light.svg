@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="206" viewBox="0 0 1200 206" fill="none">
+  <rect width="1200" height="206" rx="16" fill="#ffffff" stroke="#0b0b0e" stroke-opacity="0.10"/>
+  <rect x="36" y="26" width="150" height="24" rx="12" fill="#e0f2fe"/>
+  <circle cx="50" cy="38" r="3.5" fill="#0284c7"/>
+  <text x="61" y="42" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">FLAGSHIP · PyPI</text>
+  <text x="36" y="84" fill="#0b0b0e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">OptiSpark — Autonomous PySpark Copilot</text>
+  <text x="36" y="112" fill="#45454d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Streams Zstandard Spark EventLogs &amp; live Py4J Catalyst stats, blocks .write / DDL via Python AST</text>
+  <text x="36" y="132" fill="#45454d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">ReadOnlyValidator + 50MB OOM guard, and benchmarks rewrites on bounded LocalLimit slices.</text>
+  <rect x="36" y="158" width="66" height="24" rx="6" fill="#f1f1ef" stroke="#0b0b0e" stroke-opacity="0.10"/><text x="68.8" y="174" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">PySpark</text><rect x="109.6" y="158" width="106" height="24" rx="6" fill="#f1f1ef" stroke="#0b0b0e" stroke-opacity="0.10"/><text x="162.8" y="174" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Py4J Catalyst</text><rect x="224.0" y="158" width="86" height="24" rx="6" fill="#f1f1ef" stroke="#0b0b0e" stroke-opacity="0.10"/><text x="267.0" y="174" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Python AST</text><rect x="318.0" y="158" width="66" height="24" rx="6" fill="#f1f1ef" stroke="#0b0b0e" stroke-opacity="0.10"/><text x="350.8" y="174" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">FastAPI</text><rect x="391.6" y="158" width="59" height="24" rx="6" fill="#f1f1ef" stroke="#0b0b0e" stroke-opacity="0.10"/><text x="421.0" y="174" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Gemini</text><rect x="458.40000000000003" y="158" width="45" height="24" rx="6" fill="#f1f1ef" stroke="#0b0b0e" stroke-opacity="0.10"/><text x="481.0" y="174" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">PyPI</text>
+
+  <!-- Right Mini Terminal Visual -->
+  <rect x="748" y="24" width="420" height="158" rx="12" fill="#f3f3f1" stroke="#0b0b0e" stroke-opacity="0.10"/>
+  <circle cx="768" cy="42" r="4" fill="#ef4444" fill-opacity="0.75"/>
+  <circle cx="782" cy="42" r="4" fill="#f59e0b" fill-opacity="0.75"/>
+  <circle cx="796" cy="42" r="4" fill="#10b981" fill-opacity="0.75"/>
+  <text x="814" y="46" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">optispark repl --guard ast-readonly</text>
+  <line x1="748" y1="58" x2="1168" y2="58" stroke="#0b0b0e" stroke-opacity="0.10"/>
+  <text x="766" y="82" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">$ pip install optispark</text>
+  <text x="766" y="104" fill="#45454d" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">[catalyst] dim_campaigns = 18.4MB (broadcast)</text>
+  <text x="766" y="124" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">[safety]   AST ReadOnlyValidator · 0 writes OK</text>
+  <text x="766" y="144" fill="#0b0b0e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">[bench]    BroadcastHashJoin · 3.8x speedup</text>
+  <rect x="766" y="156" width="128" height="16" rx="4" fill="#d1fae5"/>
+  <text x="830" y="167.5" text-anchor="middle" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">50MB OOM CAP ACTIVE</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="585" height="236" viewBox="0 0 585 236" fill="none">
+  <rect width="585" height="236" rx="16" fill="#111114" stroke="#ffffff" stroke-opacity="0.11"/>
+  <rect x="26" y="22" width="168" height="22" rx="11" fill="#0b2920"/>
+  <circle cx="40" cy="33" r="3.2" fill="#10b981"/>
+  <text x="50" y="36.5" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600">LIVE APP · 4 PORTALS</text>
+  <text x="559" y="36.5" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">LIVE ON VERCEL ↗</text>
+
+  <text x="26" y="72" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">Apartment Management System</text>
+  <text x="26" y="96" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Normalized 13-table 3NF relational property, lease, parking, and</text>
+  <text x="26" y="114" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">maintenance suite across Admin, Owner, Tenant &amp; Employee portals.</text>
+
+  <!-- Mini Preview Strip -->
+  <rect x="26" y="128" width="533" height="50" rx="10" fill="#0c0c10" stroke="#ffffff" stroke-opacity="0.11"/>
+  <rect x="40" y="141" width="54" height="24" rx="5" fill="#18181d" stroke="#38bdf8" stroke-opacity="0.6"/><text x="67" y="156.5" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">3NF FK</text><text x="108" y="149" fill="#f5f5f7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">apartment-management-abhyudith.vercel.app</text><text x="108" y="166" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Landing · Enquiry · 4-Role Login · Terminate Lease · Schema UI</text>
+
+  <rect x="26" y="192" width="61" height="22" rx="6" fill="#18181d" stroke="#ffffff" stroke-opacity="0.11"/><text x="56.4" y="206.5" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">MySQL 8</text><rect x="93.80000000000001" y="192" width="80" height="22" rx="6" fill="#18181d" stroke="#ffffff" stroke-opacity="0.11"/><text x="133.8" y="206.5" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">3NF Schema</text><rect x="180.8" y="192" width="106" height="22" rx="6" fill="#18181d" stroke="#ffffff" stroke-opacity="0.11"/><text x="233.6" y="206.5" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">4 Role Portals</text><rect x="293.40000000000003" y="192" width="138" height="22" rx="6" fill="#18181d" stroke="#ffffff" stroke-opacity="0.11"/><text x="362.2" y="206.5" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Lease &amp; Billing</text>
+</svg>
