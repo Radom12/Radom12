@@ -1,35 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
   <defs>
-    <radialGradient id="topGlowDark" cx="50%" cy="0%" r="72%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+    <radialGradient id="topGlowDark" cx="35%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nodeGlowDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dotGridDark" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.065"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="280" rx="20" fill="#08080a"/>
-  <rect width="1200" height="280" rx="20" fill="url(#dotGridDark)"/>
-  <rect width="1200" height="280" rx="20" fill="url(#topGlowDark)"/>
+  <rect width="1200" height="300" rx="20" fill="#08080a"/>
+  <rect width="1200" height="300" rx="20" fill="url(#dotGridDark)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#topGlowDark)"/>
 
-  <rect x="24" y="24" width="1152" height="232" rx="16" fill="#111114" fill-opacity="0.92" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+  <rect x="22" y="22" width="1156" height="256" rx="16" fill="#111114" fill-opacity="0.93" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
 
-  <!-- Status Pill -->
-  <rect x="56" y="54" width="290" height="28" rx="14" fill="#18181d" stroke="#ffffff" stroke-opacity="0.14"/>
-  <circle cx="74" cy="68" r="4" fill="#10b981"/>
-  <text x="88" y="72" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Data Engineer I at MiQ Digital · Bengaluru</text>
+  <!-- Left Editorial Identity -->
+  <rect x="54" y="50" width="292" height="28" rx="14" fill="#18181d" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="72" cy="64" r="4" fill="#10b981">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="86" y="68" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Data Engineer I at MiQ Digital · Bengaluru</text>
 
-  <!-- Right Monogram -->
-  <rect x="1104" y="50" width="40" height="40" rx="20" fill="#f5f5f7"/>
-  <text x="1124" y="75" text-anchor="middle" fill="#08080a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">AB</text>
+  <text x="54" y="132" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2">Abhyudith M Bharadhwaj</text>
+  <text x="54" y="168" fill="#38bdf8" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" font-weight="400">Lakehouse Pipelines, Spark Tooling &amp; Applied AI.</text>
+  <text x="54" y="200" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Terabyte-scale Databricks, PySpark &amp; Snowflake systems + open-source OptiSpark on PyPI.</text>
 
-  <!-- Headline -->
-  <text x="56" y="138" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2">Abhyudith M Bharadhwaj</text>
-  <text x="56" y="176" fill="#38bdf8" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="25" font-weight="400">Lakehouse Pipelines, Spark Tooling &amp; Applied AI Systems.</text>
+  <line x1="54" y1="224" x2="725" y2="224" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="54" y="250" fill="#f5f5f7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">abhyudith.dev</text>
+  <text x="190" y="250" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">·  pip install optispark  ·  github.com/Radom12</text>
 
-  <!-- Footer Strip -->
-  <line x1="56" y1="204" x2="1144" y2="204" stroke="#ffffff" stroke-opacity="0.08"/>
-  <text x="56" y="232" fill="#f5f5f7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">abhyudith.dev</text>
-  <text x="1144" y="232" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">PySpark · Databricks · Delta Lake · Snowflake · DuckDB · AWS Bedrock</text>
+  <!-- Right Minimalist Animated Lakehouse Schematic -->
+  <rect x="760" y="46" width="388" height="208" rx="14" fill="#0b0b0e" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="780" y="70" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.1">LIVE ARCHITECTURE · MEDALLION FLOW</text>
+  <circle cx="1126" cy="66" r="3.5" fill="#38bdf8"/>
+
+  <!-- Connectors with Animated Signal Pulses -->
+  <line x1="854" y1="114" x2="964" y2="114" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+  <line x1="854" y1="114" x2="964" y2="114" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="6 14">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite"/>
+  </line>
+
+  <line x1="854" y1="186" x2="964" y2="186" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+  <line x1="854" y1="186" x2="964" y2="186" stroke="#10b981" stroke-width="1.5" stroke-dasharray="6 14">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.7s" repeatCount="indefinite"/>
+  </line>
+
+  <line x1="1044" y1="138" x2="1044" y2="164" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5"/>
+  <line x1="1044" y1="138" x2="1044" y2="164" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 8">
+    <animate attributeName="stroke-dashoffset" from="12" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Node 01: Bronze / Async -->
+  <rect x="780" y="90" width="146" height="48" rx="10" fill="#141419" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="794" y="110" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">01 · INGEST</text>
+  <text x="794" y="126" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600">S3 · 1.5M+ Async</text>
+
+  <!-- Node 02: PySpark / Delta -->
+  <rect x="974" y="90" width="154" height="48" rx="10" fill="#141419" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="988" y="110" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">02 · LAKEHOUSE</text>
+  <text x="988" y="126" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600">PySpark · Delta</text>
+
+  <!-- Node 03: DuckDB / Unity -->
+  <rect x="780" y="162" width="146" height="48" rx="10" fill="#141419" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="794" y="182" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">03 · WAREHOUSE</text>
+  <text x="794" y="198" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Unity · DuckDB</text>
+
+  <!-- Node 04: AI / Genie -->
+  <rect x="974" y="162" width="154" height="48" rx="10" fill="#141419" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="988" y="182" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">04 · APPLIED AI</text>
+  <text x="988" y="198" fill="#f5f5f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Bedrock · Genie</text>
+
+  <text x="780" y="238" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">1TB+/day · -30% DBU · AST ReadOnly Guard</text>
 </svg>
