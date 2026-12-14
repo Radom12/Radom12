@@ -140,13 +140,21 @@
 
 <br />
 
-### `03 / CORE ENGINEERING STACK`
+### `03 / CORE ENGINEERING STACK & LANGUAGE BREAKDOWN`
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
     <img alt="Core Engineering Stack" src="./assets/stack-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
+    <img alt="Repository Language Distribution Across All Public Repos" src="./assets/languages-dark.svg" width="100%" />
   </picture>
 </p>
 
